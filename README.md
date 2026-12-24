@@ -29,7 +29,7 @@ Open any dashboard to try it with sample data. No sign-in required.
   <a href="https://laluarifta.github.io/-Heroes-SaaS-Project-Management-Dashboard/"><img src="./img/portfolio/heroes-projects.webp" width="48%" alt="Open Heroes Projects to manage projects, tasks, and deadlines" /></a>
 </p>
 
-## Experience & education
+## Experience
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/workspace-still.webp">
