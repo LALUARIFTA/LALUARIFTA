@@ -1,27 +1,30 @@
-<img src="./img/portfolio/lombok.svg" width="100%" alt="Lalu Arif Trasna Ashari — Mataram, Lombok, Indonesia" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/lombok-still.webp">
+  <img src="./img/portfolio/lombok.svg" width="100%" alt="Lalu Arif Trasna Ashari — Mataram, Lombok, Indonesia" />
+</picture>
 
 <p align="center">
   <a href="https://porto.laluarif.site/"><strong>Portofolio</strong></a> ·
   <a href="https://www.linkedin.com/in/lalu-arif/">LinkedIn</a> ·
   <a href="mailto:gawahkocak@gmail.com">Email</a> ·
-  <a href="https://www.youtube.com/@laluariftrasnaashari4794/videos">YouTube</a>
+  <a href="https://www.dicoding.com/users/laluarifta/academies">Dicoding</a><br>
+  Di <a href="https://www.threads.com/@ll.ayk">Threads</a>, saya berbagi informasi seputar templat dengan komunitas.
 </p>
 
 Halo, saya **Ayek**. Saya bekerja sebagai Asisten Teknologi Informasi di **BPR NTB**. Fokus saya adalah administrasi jaringan, pengelolaan server Linux, dan otomasi konfigurasi dengan Ansible.
 
 ## Proyek pilihan
 
-Ketiga templat dasbor ini bisa dicoba tanpa akun, dengan data simulasi.
+Pilih gambar untuk mencoba dasbor dengan data simulasi.
 
-[<img src="./img/portfolio/operations.webp" width="32%" alt="Demo Heroes Operations: insiden mingguan" />][demo-ops] [<img src="./img/portfolio/vitalix.webp" width="32%" alt="Demo Vitalix: grafik kesehatan" />][demo-vitalix] [<img src="./img/portfolio/teacher.webp" width="32%" alt="Demo Heroes Teacher: tugas dan hasil belajar" />][demo-teacher]
-
-- [**Heroes Operations**](https://github.com/LALUARIFTA/heroes_operations_incident_management_dashboard) — Pilah insiden berdasarkan tingkat keparahan. [Demo][demo-ops]
-- [**Vitalix**](https://github.com/LALUARIFTA/dashboard-vitalix-health-record) — Pantau tren detak jantung dan saturasi oksigen. [Demo][demo-vitalix]
-- [**Heroes Teacher**](https://github.com/LALUARIFTA/Heroes-AI-ERP-Teacher-Dashboard) — Kelola kehadiran, tugas, dan nilai siswa per kelas. [Demo][demo-teacher]
-
-[demo-ops]: https://laluarifta.github.io/heroes_operations_incident_management_dashboard/
-[demo-vitalix]: https://laluarifta.github.io/dashboard-vitalix-health-record/
-[demo-teacher]: https://laluarifta.github.io/Heroes-AI-ERP-Teacher-Dashboard/
+<p align="center">
+  <a href="https://laluarifta.github.io/dashboard-vitalix-health-record/"><img src="./img/portfolio/vitalix.webp" width="32%" alt="Demo Vitalix — rekam kesehatan" /></a>
+  <a href="https://laluarifta.github.io/goodle_drive_cloud_storage_ui/"><img src="./img/portfolio/goodle-drive.webp" width="32%" alt="Demo Goodle Drive — penyimpanan berkas" /></a>
+  <a href="https://laluarifta.github.io/heroes_financial_analytics_money_flow_dashboard/"><img src="./img/portfolio/money-flow.webp" width="32%" alt="Demo Heroes Money Flow — analisis arus kas" /></a>
+  <a href="https://laluarifta.github.io/interactive-SaaS-Workspace-Notes-Dashboard-web/"><img src="./img/portfolio/noteflow.webp" width="32%" alt="Demo NoteFlow — catatan dan tugas tim" /></a>
+  <a href="https://laluarifta.github.io/pinhome_my_bookings_dashboard/"><img src="./img/portfolio/pinhome.webp" width="32%" alt="Demo PinHome — pemesanan properti" /></a>
+  <a href="https://laluarifta.github.io/-Heroes-SaaS-Project-Management-Dashboard/"><img src="./img/portfolio/heroes-projects.webp" width="32%" alt="Demo Heroes — manajemen proyek" /></a>
+</p>
 
 ## Latar belakang
 

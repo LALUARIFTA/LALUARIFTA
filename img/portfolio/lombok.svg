@@ -1,6 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="name scene">
   <title id="name">Lalu Arif Trasna Ashari</title>
   <desc id="scene">Mataram, Lombok. Dua menara radio terhubung di atas laut dan lereng Gunung Rinjani saat matahari terbenam.</desc>
+  <style>
+    @keyframes transmit {
+      0% { stroke-dashoffset: 0; opacity: 0; }
+      12%, 88% { opacity: 1; }
+      100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+    @keyframes broadcast {
+      from { r: 5px; opacity: .9; }
+      to { r: 35px; opacity: 0; }
+    }
+    @keyframes sail {
+      0%, 100% { transform: translate(-13px, 1px) rotate(-3deg); }
+      25% { transform: translate(0, -2px) rotate(3deg); }
+      50% { transform: translate(13px, 1px) rotate(-3deg); }
+      75% { transform: translate(0, -2px) rotate(3deg); }
+    }
+    @keyframes glimmer {
+      from { transform: translateX(-4px); opacity: .55; }
+      to { transform: translateX(4px); opacity: 1; }
+    }
+    @keyframes twinkle { to { opacity: .3; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: transmit 3.6s ease-in-out infinite alternate; }
+      .wave { animation: broadcast 1.8s ease-out infinite; }
+      .boat { animation: sail 10s ease-in-out infinite; }
+      .water path { animation: glimmer 2.2s ease-in-out infinite alternate; }
+      .water path:nth-child(2) { animation-delay: -1.8s; }
+      .stars use { animation: twinkle 2.4s ease-in-out infinite alternate; }
+      .stars use:nth-child(even) { animation-delay: -2.4s; }
+    }
+  </style>
   <defs>
     <clipPath id="frame"><rect width="1120" height="320" rx="20"/></clipPath>
     <linearGradient id="sky" x2="0" y2="1">
@@ -23,12 +54,14 @@
     <linearGradient id="reflection">
       <stop stop-color="#e08582" stop-opacity="0"/><stop offset=".5" stop-color="#ffb779"/><stop offset="1" stop-color="#f07f7d" stop-opacity="0"/>
     </linearGradient>
+    <path id="link" d="M591 150Q763-26 979 63" pathLength="100"/>
     <g id="mast" fill="#101f3b" stroke="#101f3b" stroke-linejoin="round">
       <path d="M-18 150-3 37H3L18 150M0 0V41M-11 91H11M-8 63H8M-15 120H15" fill="none" stroke-width="3"/>
       <path d="M-18 150 14 120-10 91 7 63-3 37M18 150-14 120 10 91-7 63 3 37" fill="none" stroke-width="2"/>
       <path d="M-10 20H10M-11 35H11M-9 46H9" fill="none" stroke-width="3"/>
       <rect x="-12" y="13" width="5" height="16" rx="1"/><rect x="7" y="13" width="5" height="16" rx="1"/>
       <path d="M-10 53q-12-6-8-16Z"/>
+      <circle class="wave" fill="none" stroke="#ffedbb" stroke-width="1.5" opacity="0"/>
       <circle r="3.5" fill="#fff4c1" stroke="#fc9775" stroke-width="2"/>
       <path d="M-10-9q-7 9 0 18M10-9q7 9 0 18M-17-16q-13 16 0 32M17-16q13 16 0 32" stroke="#ffdda4" stroke-width="2.5" stroke-linecap="round" fill="none"/>
     </g>
@@ -60,20 +93,26 @@
 
     <path fill="url(#sea)" d="M0 232h1120v88H0z"/>
     <path fill="url(#reflection)" d="M640 232h296l-96 65-147-14Z" opacity=".72"/>
-    <g fill="none" stroke-linecap="round">
+    <g class="water" fill="none" stroke-linecap="round">
       <path stroke="#ffe5a0" stroke-width="2" d="M700 233h131m-87 4h68m-16 4h23m-76 0h35m-17 5h47m-36 5h17m-23 6h37m-23 7h13m-28 7h19m10 7h12"/>
       <path stroke="#ffb783" stroke-width="2" d="M825 238h27m-131 9h22m66 3h28m-89 4h11m49 6h19m-80 4h10m22 17h19m-38 8h18m31-18h14m-39 28h11"/>
       <path stroke="#91c3cf" opacity=".75" d="M605 243h60m-28 8h44m-14 20h36m-91-11h42m183-14h44m-53 15h25m-152-3h26m-33 31h49m-117-9h30m83 16h14m-64 6h31m93-24h33m-22 12h17"/>
     </g>
     <path fill="#142f54" d="M303 144l74-6 57 33 30 6 46 24 30-4 35 18 27 1 23 11 42 9 17 6H303Z"/>
     <path fill="url(#night)" d="M0 0h1120v320H0z"/>
-    <g fill="#ffeed1">
+    <g class="stars" fill="#ffeed1">
       <use xlink:href="#star" x="420" y="51"/><use xlink:href="#star" x="552" y="86"/><use xlink:href="#star" x="709" y="33"/><use xlink:href="#star" x="1053" y="38"/>
       <circle cx="344" cy="31" r="1"/><circle cx="393" cy="92" r="1.5"/><circle cx="486" cy="69" r="1.2"/><circle cx="522" cy="23" r="1.5"/>
       <circle cx="609" cy="95" r="1.4"/><circle cx="577" cy="36" r="1"/><circle cx="654" cy="53" r="1.7"/><circle cx="754" cy="55" r="1"/>
       <circle cx="884" cy="68" r="1.4"/><circle cx="811" cy="18" r="1.3"/><circle cx="937" cy="24" r="1.5"/><circle cx="1082" cy="69" r="1.4"/>
     </g>
-    <path d="M591 150Q763-26 979 63" fill="none" stroke="#ffe9c1" stroke-dasharray="2 7" stroke-linecap="round" stroke-width="1.7" opacity=".8"/>
+    <g fill="none" stroke-linecap="round">
+      <use xlink:href="#link" stroke="#ffe9c1" stroke-dasharray=".47 1.66" stroke-width="1.7" opacity=".8"/>
+      <g class="signal" stroke-dasharray=".1 101" opacity="0">
+        <use xlink:href="#link" stroke="#ffc481" stroke-opacity=".35" stroke-width="15"/>
+        <use xlink:href="#link" stroke="#fff9d9" stroke-width="6"/>
+      </g>
+    </g>
     <use xlink:href="#mast" transform="translate(591 150) scale(.45)"/>
     <use xlink:href="#mast" transform="translate(979 63)"/>
     <path fill="#192e51" d="M1120 182l-22-3-31 12-21-3-26 13-38 4-27 10-17 1-29 12-31 3-17 6-49 5h308Z"/>
@@ -86,9 +125,11 @@
     <use xlink:href="#palm" transform="translate(481 272) rotate(8) scale(.48)"/>
     <use xlink:href="#palm" transform="translate(505 270) rotate(-2) scale(.35)"/>
     <g transform="translate(709 272)">
-      <path fill="#11294a" d="M-18-5h36l-7 5h-23Z M-1-36h1v32h-1Z"/>
-      <path fill="#ffe6b0" d="M-3-33v26h-13Z"/><path fill="#ff9f72" d="M1-27 13-7H1Z"/>
-      <path d="M-20 2h38m-26 4H6" stroke="#152c51" stroke-width="1.6"/>
+      <g class="boat">
+        <path fill="#11294a" d="M-18-5h36l-7 5h-23Z M-1-36h1v32h-1Z"/>
+        <path fill="#ffe6b0" d="M-3-33v26h-13Z"/><path fill="#ff9f72" d="M1-27 13-7H1Z"/>
+        <path d="M-20 2h38m-26 4H6" stroke="#152c51" stroke-width="1.6"/>
+      </g>
     </g>
     <g font-family="'Segoe UI', Arial, sans-serif">
       <text x="55" y="111" fill="#fffaf0" font-size="80" font-weight="700" letter-spacing="-3">Lalu Arif<tspan x="54" y="190">Trasna Ashari</tspan></text>
