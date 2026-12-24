@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="name scene">
   <title id="name">Lalu Arif Trasna Ashari</title>
-  <desc id="scene">Mataram, Lombok. Dua menara radio terhubung di atas laut dan lereng Gunung Rinjani saat matahari terbenam.</desc>
+  <desc id="scene">Two radio towers connect across the water in Mataram, Lombok, as the sun sets behind Mount Rinjani.</desc>
   <style>
     @keyframes transmit {
       0% { stroke-dashoffset: 0; opacity: 0; }

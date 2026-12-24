@@ -4,44 +4,56 @@
 </picture>
 
 <p align="center">
-  <a href="https://porto.laluarif.site/"><strong>Portofolio</strong></a> ·
+  <strong>Hi, I’m Ayek.</strong> I work in IT operations at <strong>BPR NTB</strong> in Lombok, Indonesia.<br>
+  I manage networks and use Ansible to automate Linux server configuration.
+</p>
+
+<p align="center">
+  <a href="https://porto.laluarif.site/"><strong>Portfolio</strong></a> ·
   <a href="https://www.linkedin.com/in/lalu-arif/">LinkedIn</a> ·
   <a href="mailto:gawahkocak@gmail.com">Email</a> ·
   <a href="https://www.dicoding.com/users/laluarifta/academies">Dicoding</a><br>
-  Di <a href="https://www.threads.com/@ll.ayk">Threads</a>, saya berbagi informasi seputar templat dengan komunitas.
+  I share new dashboard templates and updates with the community on <a href="https://www.threads.com/@ll.ayk">Threads</a>.
 </p>
 
-Halo, saya **Ayek**. Saya bekerja sebagai Asisten Teknologi Informasi di **BPR NTB**. Fokus saya adalah administrasi jaringan, pengelolaan server Linux, dan otomasi konfigurasi dengan Ansible.
+## Dashboard gallery
 
-## Proyek pilihan
-
-Pilih gambar untuk mencoba dasbor dengan data simulasi.
+Open any dashboard to try it with sample data. No sign-in required.
 
 <p align="center">
-  <a href="https://laluarifta.github.io/dashboard-vitalix-health-record/"><img src="./img/portfolio/vitalix.webp" width="32%" alt="Demo Vitalix — rekam kesehatan" /></a>
-  <a href="https://laluarifta.github.io/goodle_drive_cloud_storage_ui/"><img src="./img/portfolio/goodle-drive.webp" width="32%" alt="Demo Goodle Drive — penyimpanan berkas" /></a>
-  <a href="https://laluarifta.github.io/heroes_financial_analytics_money_flow_dashboard/"><img src="./img/portfolio/money-flow.webp" width="32%" alt="Demo Heroes Money Flow — analisis arus kas" /></a>
-  <a href="https://laluarifta.github.io/interactive-SaaS-Workspace-Notes-Dashboard-web/"><img src="./img/portfolio/noteflow.webp" width="32%" alt="Demo NoteFlow — catatan dan tugas tim" /></a>
-  <a href="https://laluarifta.github.io/pinhome_my_bookings_dashboard/"><img src="./img/portfolio/pinhome.webp" width="32%" alt="Demo PinHome — pemesanan properti" /></a>
-  <a href="https://laluarifta.github.io/-Heroes-SaaS-Project-Management-Dashboard/"><img src="./img/portfolio/heroes-projects.webp" width="32%" alt="Demo Heroes — manajemen proyek" /></a>
+  <a href="https://laluarifta.github.io/dashboard-vitalix-health-record/"><img src="./img/portfolio/vitalix.webp" width="48%" alt="Open Vitalix, a health records dashboard" /></a>&nbsp;
+  <a href="https://laluarifta.github.io/goodle_drive_cloud_storage_ui/"><img src="./img/portfolio/goodle-drive.webp" width="48%" alt="Open Goodle Drive, a cloud file manager" /></a><br>
+  <a href="https://laluarifta.github.io/heroes_financial_analytics_money_flow_dashboard/"><img src="./img/portfolio/money-flow.webp" width="48%" alt="Open Money Flow to explore income and spending" /></a>&nbsp;
+  <a href="https://laluarifta.github.io/interactive-SaaS-Workspace-Notes-Dashboard-web/"><img src="./img/portfolio/noteflow.webp" width="48%" alt="Open NoteFlow, a workspace for team notes and tasks" /></a><br>
+  <a href="https://laluarifta.github.io/pinhome_my_bookings_dashboard/"><img src="./img/portfolio/pinhome.webp" width="48%" alt="Open PinHome, a rental booking dashboard" /></a>&nbsp;
+  <a href="https://laluarifta.github.io/-Heroes-SaaS-Project-Management-Dashboard/"><img src="./img/portfolio/heroes-projects.webp" width="48%" alt="Open Heroes Projects to manage projects, tasks, and deadlines" /></a>
 </p>
 
-## Latar belakang
+## Experience & education
 
-Saya lulusan Ilmu Komputer (S.Kom.) dari **Universitas Bumigora**. Saat ini saya mendalami Kubernetes dan Red Hat OpenShift.
+<img align="right" width="34%" src="./img/portfolio/workspace.svg" alt="A laptop and network equipment overlooking Lombok at dusk" />
 
-<details>
-<summary><strong>Pengalaman kerja dan komunitas</strong></summary>
+**IT Assistant** · BPR NTB\
+_Aug 2026 – Present_\
+I provide IT support for day-to-day banking operations.
 
-- **BPR NTB** — Asisten Teknologi Informasi untuk operasional TI dan sistem perbankan (sejak Agustus 2026).
-- **UKM Programming Community & NetCom** — Memimpin penyusunan kurikulum Java, Dart, dan jaringan (Januari 2022 – Februari 2025).
-- **Kampus Mengajar Angkatan 7** — Mengajar dan memetakan kurikulum (Desember 2023 – Juni 2024).
-- **Universitas Negeri Surabaya** — Mengelola jaringan dan memberikan dukungan TI (September – Desember 2023).
+**Curriculum Lead** · UKM Programming Community & NetCom\
+_Jan 2022 – Feb 2025_\
+I led the design of courses in Java, Dart, and computer networking.
 
-</details>
+**Teacher** · Kampus Mengajar, Cohort 7\
+_Dec 2023 – Jun 2024_\
+I taught classes and helped map the school curriculum.
 
-## Kontribusi GitHub
+**Network Administrator** · Universitas Negeri Surabaya\
+_Sep 2023 – Dec 2023_\
+I managed campus networks and provided IT support.
+
+**Computer Science (S.Kom.)** · Universitas Bumigora\
+I’m currently exploring Kubernetes and Red Hat OpenShift.
+
+## GitHub contributions
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Grafik kontribusi 3D satu tahun terakhir" width="100%" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D chart of my GitHub contributions over the past year" width="100%" />
 </div>
