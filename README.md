@@ -31,7 +31,10 @@ Open any dashboard to try it with sample data. No sign-in required.
 
 ## Experience & education
 
-<img align="right" width="34%" src="./img/portfolio/workspace.svg" alt="A laptop and network equipment overlooking Lombok at dusk" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/workspace-still.webp">
+  <img align="right" width="34%" src="./img/portfolio/workspace.svg" alt="A laptop and network equipment overlooking Lombok at dusk" />
+</picture>
 
 **IT Assistant** · BPR NTB\
 _Aug 2026 – Present_\
@@ -48,9 +51,6 @@ I taught classes and helped map the school curriculum.
 **Network Administrator** · Universitas Negeri Surabaya\
 _Sep 2023 – Dec 2023_\
 I managed campus networks and provided IT support.
-
-**Computer Science (S.Kom.)** · Universitas Bumigora\
-I’m currently exploring Kubernetes and Red Hat OpenShift.
 
 ## GitHub contributions
 

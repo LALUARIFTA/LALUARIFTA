@@ -1,7 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="424" viewBox="0 0 400 424" role="img" aria-labelledby="title">
   <title id="title">A laptop and network equipment at a desk overlooking Lombok at dusk</title>
+  <style>
+    @keyframes type {
+      0%, 5% { width: 0; }
+      30%, 100% { width: 122px; }
+    }
+    @keyframes print {
+      0%, 30% { transform: translateY(-46px); }
+      62%, 100% { transform: translateY(0); }
+    }
+    @keyframes clear {
+      0%, 91% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes traffic {
+      0%, 43%, 100% { opacity: 1; }
+      15%, 70%, 85% { opacity: .15; }
+    }
+    @keyframes rise {
+      0% { transform: translate(0, 9px); opacity: 0; }
+      30% { opacity: .85; }
+      55% { transform: translate(3px, -3px); }
+      100% { transform: translate(-3px, -16px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg { --cycle: 6s; }
+      #command rect { animation: type var(--cycle) steps(17) infinite; }
+      #output rect, .line { animation: print var(--cycle) steps(4) infinite; }
+      .terminal { animation: clear var(--cycle) infinite; }
+      .cursor { animation: blink 1.2s steps(1) infinite; }
+      .ports { animation: traffic 2.8s ease-in-out var(--delay, 0s) infinite; }
+      .steam path { animation: rise 3.6s ease-in-out infinite; }
+      .steam path + path { animation-delay: -1.8s; }
+    }
+  </style>
   <defs>
     <clipPath id="frame"><rect width="400" height="424" rx="22"/></clipPath>
+    <clipPath id="command"><rect x="134" y="219" width="122" height="14"/></clipPath>
+    <clipPath id="output"><rect x="100" y="222" width="164" height="60"/></clipPath>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#142952"/><stop offset=".52" stop-color="#5d518b"/><stop offset=".83" stop-color="#e77578"/><stop offset="1" stop-color="#ffba78"/>
     </linearGradient>
@@ -18,7 +55,7 @@
     <g id="switch">
       <rect width="95" height="25" rx="4" fill="#111f3a" stroke="#5a6290" stroke-width="2"/>
       <path stroke="#293e63" stroke-width="9" stroke-dasharray="8 3" d="M10 12h53"/>
-      <path stroke="#5fdcd2" stroke-width="3" d="M11 8h4m8 0h4m19 0h4m25 4h3"/>
+      <path class="ports" stroke="#5fdcd2" stroke-width="3" d="M11 8h4m8 0h4m19 0h4m25 4h3"/>
       <path stroke="#ffb575" stroke-width="3" d="M34 8h4m47 4h3"/>
     </g>
   </defs>
@@ -50,15 +87,27 @@
     </g>
     <ellipse cx="216" cy="343" rx="171" ry="16" fill="#1e1e42" opacity=".5"/>
     <path d="M309 255v-61m67 61v-73" stroke="#111d37" stroke-linecap="round" stroke-width="6"/>
-    <use href="#switch" x="295" y="240"/><use href="#switch" x="295" y="266"/><use href="#switch" x="295" y="292"/>
+    <use href="#switch" x="295" y="240"/>
+    <use href="#switch" x="295" y="266" style="--delay: -.9s"/>
+    <use href="#switch" x="295" y="292" style="--delay: -1.8s"/>
     <path d="M353 280v14q0 39-36 39h-64" stroke="#f69268" stroke-width="4" fill="none"/>
     <rect x="86" y="184" width="200" height="135" rx="10" fill="#101d37" stroke="#9292ad" stroke-width="3"/>
     <rect x="94" y="193" width="184" height="117" rx="4" fill="#1b3354"/>
     <g stroke-width="5" fill="none" stroke-linecap="round">
       <path d="M105 204h1m9 0h1m9 0h1" stroke="#ff9677"/>
-      <path d="M107 221l5 4-5 4m12-2h8m-10 15h30m-23 23h19m-26 11h69" stroke="#8bede2"/>
-      <path d="M140 226h73m-56 16h35m-68 11h65m-72 35h11" stroke="#87aaff"/>
-      <path d="M225 226h26m-51 16h24m-27 11h9m-53 12h53" stroke="#ffbf7e"/>
+      <path d="M107 221l5 4-5 4m12-2h8" stroke="#8bede2"/>
+      <g class="terminal">
+        <g clip-path="url(#command)">
+          <path d="M140 226h73" stroke="#87aaff"/>
+          <path d="M225 226h26" stroke="#ffbf7e"/>
+        </g>
+        <g clip-path="url(#output)">
+          <path d="M117 242h30M124 265h19M117 276h69" stroke="#8bede2"/>
+          <path d="M157 242h35M124 253h65" stroke="#87aaff"/>
+          <path d="M200 242h24M197 253h9M153 265h53" stroke="#ffbf7e"/>
+        </g>
+        <g class="line"><path class="cursor" d="M117 288h11" stroke="#87aaff"/></g>
+      </g>
     </g>
     <path fill="#b3b2c6" d="M85 317h202l25 24H60z"/>
     <path fill="#545c85" d="M60 341h252q0 7-8 7H68q-8 0-8-7Z"/>
@@ -67,7 +116,10 @@
     <path fill="none" stroke="#fb9667" stroke-width="7" d="M36 319C6 309 10 347 36 342"/>
     <path d="M30 310h47l-3 37q-1 9-20 9t-21-9Z" fill="#f4865e"/>
     <ellipse cx="53.5" cy="310" rx="23.5" ry="6" fill="#ffce90"/><ellipse cx="54" cy="311" rx="19" ry="4.5" fill="#58384c"/>
-    <path d="M46 295q-6-6 0-13t0-13m12 27q-6-6 0-11" fill="none" stroke="#ffddad" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+    <g class="steam" fill="none" stroke="#ffddad" stroke-width="2.5" stroke-linecap="round" opacity=".8">
+      <path d="M46 295q-6-6 0-13t0-13"/>
+      <path d="M58 296q-6-6 0-11"/>
+    </g>
     <g transform="translate(250 369) rotate(-8)">
       <rect width="108" height="52" rx="4" fill="#172340"/><rect width="108" height="47" rx="4" fill="#e9b995"/>
       <rect y="-5" width="108" height="48" rx="4" fill="#35697e"/><path d="M12-5v48" stroke="#11415e" stroke-width="3"/>
