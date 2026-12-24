@@ -40,23 +40,6 @@ Saya lulusan Ilmu Komputer (S.Kom.) dari **Universitas Bumigora**. Saat ini saya
 
 </details>
 
-<details>
-<summary><strong>Teknologi dan pelatihan</strong></summary>
-
-**Teknologi yang saya gunakan**
-
-- Infrastruktur dan otomasi: Red Hat Enterprise Linux, Ansible, Docker, GitHub Actions, n8n.
-- Pengembangan aplikasi: Java, JavaScript, TypeScript, React, Node.js, PHP, Laravel, Dart, Flutter.
-- Basis data: MySQL dan Supabase.
-
-**Pelatihan dan sertifikasi**
-
-- **Red Hat** — OpenShift Administration I (DO180, Juli 2025), Enterprise Linux Automation with Ansible (RH294, November 2024), dan Network Automation with Red Hat Ansible (DO457).
-- **PT BPR NTB Perseroda** — Basic Teller & Admin Operations (Agustus 2026).
-- [**Dicoding Indonesia**](https://www.dicoding.com/users/laluarifta/academies) — Dasar-dasar DevOps dan jaringan komputer.
-
-</details>
-
 ## Kontribusi GitHub
 
 <div align="center">
