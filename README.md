@@ -1,25 +1,44 @@
-# Lalu Arif Trasna Ashari
+<img src="./img/portfolio/lombok.svg" width="100%" alt="Lalu Arif Trasna Ashari — Mataram, Lombok, Indonesia" />
 
-Halo, saya **Ayek**. Saya tinggal di Mataram, Nusa Tenggara Barat, dan bekerja sebagai Asisten Teknologi Informasi di **BPR NTB**.
+<p align="center">
+  <a href="https://porto.laluarif.site/"><strong>Portofolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/lalu-arif/">LinkedIn</a> ·
+  <a href="mailto:gawahkocak@gmail.com">Email</a> ·
+  <a href="https://www.youtube.com/@laluariftrasnaashari4794/videos">YouTube</a>
+</p>
 
-Fokus saya adalah administrasi jaringan, pengelolaan server Linux, dan otomasi konfigurasi dengan Ansible. Saat ini saya mendalami Kubernetes dan Red Hat OpenShift.
+Halo, saya **Ayek**. Saya bekerja sebagai Asisten Teknologi Informasi di **BPR NTB**. Fokus saya adalah administrasi jaringan, pengelolaan server Linux, dan otomasi konfigurasi dengan Ansible.
 
-[Portofolio](https://porto.laluarif.site/) · [LinkedIn](https://www.linkedin.com/in/lalu-arif/) · [Email](mailto:gawahkocak@gmail.com) · [YouTube](https://www.youtube.com/@laluariftrasnaashari4794/videos) · [Dicoding](https://www.dicoding.com/users/laluarifta/academies)
+## Proyek pilihan
+
+Ketiga templat dasbor ini bisa dicoba tanpa akun, dengan data simulasi.
+
+[<img src="./img/portfolio/operations.webp" width="32%" alt="Demo Heroes Operations: insiden mingguan" />][demo-ops] [<img src="./img/portfolio/vitalix.webp" width="32%" alt="Demo Vitalix: grafik kesehatan" />][demo-vitalix] [<img src="./img/portfolio/teacher.webp" width="32%" alt="Demo Heroes Teacher: tugas dan hasil belajar" />][demo-teacher]
+
+- [**Heroes Operations**](https://github.com/LALUARIFTA/heroes_operations_incident_management_dashboard) — Pilah insiden berdasarkan tingkat keparahan. [Demo][demo-ops]
+- [**Vitalix**](https://github.com/LALUARIFTA/dashboard-vitalix-health-record) — Pantau tren detak jantung dan saturasi oksigen. [Demo][demo-vitalix]
+- [**Heroes Teacher**](https://github.com/LALUARIFTA/Heroes-AI-ERP-Teacher-Dashboard) — Kelola kehadiran, tugas, dan nilai siswa per kelas. [Demo][demo-teacher]
+
+[demo-ops]: https://laluarifta.github.io/heroes_operations_incident_management_dashboard/
+[demo-vitalix]: https://laluarifta.github.io/dashboard-vitalix-health-record/
+[demo-teacher]: https://laluarifta.github.io/Heroes-AI-ERP-Teacher-Dashboard/
+
+## Latar belakang
+
+Saya lulusan Ilmu Komputer (S.Kom.) dari **Universitas Bumigora**. Saat ini saya mendalami Kubernetes dan Red Hat OpenShift.
 
 <details>
-<summary>Pengalaman dan pendidikan</summary>
+<summary><strong>Pengalaman kerja dan komunitas</strong></summary>
 
 - **BPR NTB** — Asisten Teknologi Informasi untuk operasional TI dan sistem perbankan (sejak Agustus 2026).
 - **UKM Programming Community & NetCom** — Memimpin penyusunan kurikulum Java, Dart, dan jaringan (Januari 2022 – Februari 2025).
 - **Kampus Mengajar Angkatan 7** — Mengajar dan memetakan kurikulum (Desember 2023 – Juni 2024).
 - **Universitas Negeri Surabaya** — Mengelola jaringan dan memberikan dukungan TI (September – Desember 2023).
 
-Saya menempuh S1 Ilmu Komputer di **Universitas Bumigora** dan meraih gelar S.Kom.
-
 </details>
 
 <details>
-<summary>Teknologi dan pelatihan</summary>
+<summary><strong>Teknologi dan pelatihan</strong></summary>
 
 **Teknologi yang saya gunakan**
 
@@ -31,17 +50,9 @@ Saya menempuh S1 Ilmu Komputer di **Universitas Bumigora** dan meraih gelar S.Ko
 
 - **Red Hat** — OpenShift Administration I (DO180, Juli 2025), Enterprise Linux Automation with Ansible (RH294, November 2024), dan Network Automation with Red Hat Ansible (DO457).
 - **PT BPR NTB Perseroda** — Basic Teller & Admin Operations (Agustus 2026).
-- **Dicoding Indonesia** — Dasar-dasar DevOps dan jaringan komputer.
+- [**Dicoding Indonesia**](https://www.dicoding.com/users/laluarifta/academies) — Dasar-dasar DevOps dan jaringan komputer.
 
 </details>
-
-## Proyek pilihan
-
-Saya membagikan templat dasbor web yang bisa dicoba tanpa akun. Semua demo menggunakan data simulasi.
-
-- [**Heroes Operations**](https://github.com/LALUARIFTA/heroes_operations_incident_management_dashboard) — Tinjau tingkat keparahan insiden dan panduan penanganannya. [Demo](https://laluarifta.github.io/heroes_operations_incident_management_dashboard/)
-- [**Vitalix**](https://github.com/LALUARIFTA/dashboard-vitalix-health-record) — Pantau tren detak jantung dan saturasi oksigen. [Demo](https://laluarifta.github.io/dashboard-vitalix-health-record/)
-- [**Heroes Teacher**](https://github.com/LALUARIFTA/Heroes-AI-ERP-Teacher-Dashboard) — Catat kehadiran, susun tugas, dan kelola nilai siswa. [Demo](https://laluarifta.github.io/Heroes-AI-ERP-Teacher-Dashboard/)
 
 ## Kontribusi GitHub
 

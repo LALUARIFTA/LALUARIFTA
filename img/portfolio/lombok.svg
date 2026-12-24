@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="name scene">
+  <title id="name">Lalu Arif Trasna Ashari</title>
+  <desc id="scene">Mataram, Lombok. Dua menara radio terhubung di atas laut dan lereng Gunung Rinjani saat matahari terbenam.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1120" height="320" rx="20"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#193766"/><stop offset=".42" stop-color="#80608b"/>
+      <stop offset=".76" stop-color="#f48169"/><stop offset="1" stop-color="#ffd397"/>
+    </linearGradient>
+    <radialGradient id="sunset" cx="70%" cy="75%" r="48%" gradientTransform="translate(392 0) scale(.5 1)">
+      <stop stop-color="#ffe49c"/><stop offset=".48" stop-color="#ff9a60" stop-opacity=".85"/><stop offset="1" stop-color="#ff9261" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="night">
+      <stop stop-color="#101d40"/><stop offset=".32" stop-color="#14284f"/>
+      <stop offset=".65" stop-color="#172c55" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2=".2" y2="1">
+      <stop stop-color="#483965"/><stop offset="1" stop-color="#93618a"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#6fb8c6"/><stop offset=".52" stop-color="#28618a"/><stop offset="1" stop-color="#18385e"/>
+    </linearGradient>
+    <linearGradient id="reflection">
+      <stop stop-color="#e08582" stop-opacity="0"/><stop offset=".5" stop-color="#ffb779"/><stop offset="1" stop-color="#f07f7d" stop-opacity="0"/>
+    </linearGradient>
+    <g id="mast" fill="#101f3b" stroke="#101f3b" stroke-linejoin="round">
+      <path d="M-18 150-3 37H3L18 150M0 0V41M-11 91H11M-8 63H8M-15 120H15" fill="none" stroke-width="3"/>
+      <path d="M-18 150 14 120-10 91 7 63-3 37M18 150-14 120 10 91-7 63 3 37" fill="none" stroke-width="2"/>
+      <path d="M-10 20H10M-11 35H11M-9 46H9" fill="none" stroke-width="3"/>
+      <rect x="-12" y="13" width="5" height="16" rx="1"/><rect x="7" y="13" width="5" height="16" rx="1"/>
+      <path d="M-10 53q-12-6-8-16Z"/>
+      <circle r="3.5" fill="#fff4c1" stroke="#fc9775" stroke-width="2"/>
+      <path d="M-10-9q-7 9 0 18M10-9q7 9 0 18M-17-16q-13 16 0 32M17-16q13 16 0 32" stroke="#ffdda4" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    </g>
+    <g id="palm" fill="#0d1d38">
+      <path d="M-4 2Q-3-38 13-72Q2-41 4 2Z"/>
+      <path d="M13-70Q-5-92-27-69L-9-73-14-69 5-71Q-18-67-18-42L-9-55-10-50 1-61 0-57 13-69Q1-55 11-40L13-53 15-49 16-66Q34-61 37-42Q43-63 23-70L39-68 34-72 51-66Q44-83 20-74L32-83 29-83 44-91Q23-93 14-74Q8-93-12-91L-1-86-4-86Z"/>
+    </g>
+    <path id="star" d="M0-5 1-1 5 0 1 1 0 5-1 1-5 0-1-1Z"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path fill="#101d40" d="M0 0h1120v320H0z"/>
+    <path fill="url(#sky)" d="M0 0h1120v235H0z"/>
+    <path fill="url(#sunset)" d="M0 0h1120v235H0z"/>
+    <circle cx="788" cy="137" r="64" fill="#ffb869" opacity=".45"/>
+    <circle cx="788" cy="137" r="58" fill="#fff0b5"/>
+    <g fill="#ffcb91" opacity=".78">
+      <path d="M618 130h101l-20-4-10-6-14 1-16-5-17 10Z M670 135h82l-32 3Z"/>
+      <path d="M886 95h234V79l-24-2-9 6-15-5-11 7-18-1-17 6-32 2-48-4Z"/>
+      <path d="M712 153h56l-27-3Z M801 106h67l-29-3Z M656 161h107l-46 3Z"/>
+    </g>
+    <path fill="#b16a83" d="M401 234v-36l75-38 36 10 21-8 50 20 43-12 33 15 15-3 32 11 34 8 69 33Z"/>
+    <path fill="url(#ridge)" d="M572 234l47-22 24-3 18-10 36-9 29-15 16-4 18-13 19-6 37-25 15-6 18-19 12-4 6-5 9 8 24 7 16 15 16 6 19 16 45 18 25 2 34 10 32-22 33 7v74Z"/>
+    <path fill="#db7b77" d="M621 213l70-23 39-17 14-3 18-14 15-3 39-26 15-6 18-19 12-4 6-5-10 17-9 4-11 21-12 6 5-13-37 35 7-13-30 23 4-9-21 11-25 7-50 22Z"/>
+    <path fill="#875074" d="M864 102l2 20-23 22-18 27 32-25 6-11 9-7ZM878 109l17 26 25 10 17 15-24-12-19-4-7-10Z"/>
+    <path fill="#394978" d="M646 234l31-17 30-8 17-11 29-3 22-9 16-1 44-18 21 2 18-6 26 10 28-6 37 9 28-7 43 10 46-26 38 2v79Z"/>
+    <path fill="#253d69" d="M712 234l68-17 52-6 54-18 37-2 27-12 30 8 30-6 16 2 26-11 44 9 24-10v63Z"/>
+    <path fill="#2b456e" d="M417 233v-51l54-11 77 24 17-3 28 12 20-1 34 13 22 1 42 16Z"/>
+
+    <path fill="url(#sea)" d="M0 232h1120v88H0z"/>
+    <path fill="url(#reflection)" d="M640 232h296l-96 65-147-14Z" opacity=".72"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#ffe5a0" stroke-width="2" d="M700 233h131m-87 4h68m-16 4h23m-76 0h35m-17 5h47m-36 5h17m-23 6h37m-23 7h13m-28 7h19m10 7h12"/>
+      <path stroke="#ffb783" stroke-width="2" d="M825 238h27m-131 9h22m66 3h28m-89 4h11m49 6h19m-80 4h10m22 17h19m-38 8h18m31-18h14m-39 28h11"/>
+      <path stroke="#91c3cf" opacity=".75" d="M605 243h60m-28 8h44m-14 20h36m-91-11h42m183-14h44m-53 15h25m-152-3h26m-33 31h49m-117-9h30m83 16h14m-64 6h31m93-24h33m-22 12h17"/>
+    </g>
+    <path fill="#142f54" d="M303 144l74-6 57 33 30 6 46 24 30-4 35 18 27 1 23 11 42 9 17 6H303Z"/>
+    <path fill="url(#night)" d="M0 0h1120v320H0z"/>
+    <g fill="#ffeed1">
+      <use xlink:href="#star" x="420" y="51"/><use xlink:href="#star" x="552" y="86"/><use xlink:href="#star" x="709" y="33"/><use xlink:href="#star" x="1053" y="38"/>
+      <circle cx="344" cy="31" r="1"/><circle cx="393" cy="92" r="1.5"/><circle cx="486" cy="69" r="1.2"/><circle cx="522" cy="23" r="1.5"/>
+      <circle cx="609" cy="95" r="1.4"/><circle cx="577" cy="36" r="1"/><circle cx="654" cy="53" r="1.7"/><circle cx="754" cy="55" r="1"/>
+      <circle cx="884" cy="68" r="1.4"/><circle cx="811" cy="18" r="1.3"/><circle cx="937" cy="24" r="1.5"/><circle cx="1082" cy="69" r="1.4"/>
+    </g>
+    <path d="M591 150Q763-26 979 63" fill="none" stroke="#ffe9c1" stroke-dasharray="2 7" stroke-linecap="round" stroke-width="1.7" opacity=".8"/>
+    <use xlink:href="#mast" transform="translate(591 150) scale(.45)"/>
+    <use xlink:href="#mast" transform="translate(979 63)"/>
+    <path fill="#192e51" d="M1120 182l-22-3-31 12-21-3-26 13-38 4-27 10-17 1-29 12-31 3-17 6-49 5h308Z"/>
+    <path fill="#101f3b" d="M1120 201l-26 3-11-2-20 7-14-2-33 11-29-1-22 10-27 7-27 15-36 5-16 8 99 4 67-9 95-1Z"/>
+    <use xlink:href="#palm" transform="translate(1049 218) rotate(-16) scale(1.14)"/>
+    <use xlink:href="#palm" transform="translate(1074 215) rotate(10) scale(.86)"/>
+    <use xlink:href="#palm" transform="translate(1016 224) rotate(-22) scale(.57)"/>
+    <path fill="#0d1d38" d="M1120 202l-38 24-30-2-36 23-12 1-46 18-28 2-42 14-60 8-21 8-34 6-48 16h395ZM0 249l103 14 70-4 59 9 45-6 50 11 56-6 40 4 45-7 22 3 16-5 53 9 31 15 62 12 55 22H0Z"/>
+    <use xlink:href="#palm" transform="translate(469 270) rotate(-17) scale(.6)"/>
+    <use xlink:href="#palm" transform="translate(481 272) rotate(8) scale(.48)"/>
+    <use xlink:href="#palm" transform="translate(505 270) rotate(-2) scale(.35)"/>
+    <g transform="translate(709 272)">
+      <path fill="#11294a" d="M-18-5h36l-7 5h-23Z M-1-36h1v32h-1Z"/>
+      <path fill="#ffe6b0" d="M-3-33v26h-13Z"/><path fill="#ff9f72" d="M1-27 13-7H1Z"/>
+      <path d="M-20 2h38m-26 4H6" stroke="#152c51" stroke-width="1.6"/>
+    </g>
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <text x="55" y="111" fill="#fffaf0" font-size="80" font-weight="700" letter-spacing="-3">Lalu Arif<tspan x="54" y="190">Trasna Ashari</tspan></text>
+      <path d="M60 236h42" stroke="#ffae79" stroke-width="4"/>
+      <text x="119" y="245" font-size="28" font-weight="500" fill="#ffdbb1">Mataram, Lombok</text>
+    </g>
+  </g>
+</svg>
