@@ -18,7 +18,9 @@
 
 ## Dashboard gallery
 
-Open any dashboard to try it with sample data. No sign-in required.
+<p align="center">
+  Open any dashboard to try it with sample data. No sign-in required.
+</p>
 
 <p align="center">
   <strong>Featured template: Vitalix</strong> ·
