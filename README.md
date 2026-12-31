@@ -21,6 +21,14 @@
 Open any dashboard to try it with sample data. No sign-in required.
 
 <p align="center">
+  <strong>Featured template: Vitalix</strong> ·
+  <a href="https://laluarifta.github.io/dashboard-vitalix-health-record/">Live demo</a> ·
+  <a href="https://github.com/LALUARIFTA/dashboard-vitalix-health-record">View repository</a> ·
+  <a href="https://github.com/LALUARIFTA/dashboard-vitalix-health-record/generate">Use this template</a><br>
+  Search for <code>HRV</code> in the demo, open the heart rate variability record, then export the Pulse data as CSV.
+</p>
+
+<p align="center">
   <a href="https://laluarifta.github.io/dashboard-vitalix-health-record/"><img src="./img/portfolio/vitalix.webp" width="48%" alt="Open Vitalix, a health records dashboard" /></a>&nbsp;
   <a href="https://laluarifta.github.io/goodle_drive_cloud_storage_ui/"><img src="./img/portfolio/goodle-drive.webp" width="48%" alt="Open Goodle Drive, a cloud file manager" /></a><br>
   <a href="https://laluarifta.github.io/heroes_financial_analytics_money_flow_dashboard/"><img src="./img/portfolio/money-flow.webp" width="48%" alt="Open Money Flow to explore income and spending" /></a>&nbsp;
