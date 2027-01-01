@@ -20,18 +20,39 @@
 ## Dashboard gallery
 
 <p align="center">
-  <a href="https://laluarifta.github.io/dashboard-vitalix-health-record/"><img src="./img/portfolio/vitalix.webp" width="48%" alt="Open Vitalix, a health records dashboard" /></a>&nbsp;
-  <a href="https://laluarifta.github.io/goodle_drive_cloud_storage_ui/"><img src="./img/portfolio/goodle-drive.webp" width="48%" alt="Open Goodle Drive, a cloud file manager" /></a><br>
-  <a href="https://laluarifta.github.io/heroes_financial_analytics_money_flow_dashboard/"><img src="./img/portfolio/money-flow.webp" width="48%" alt="Open Money Flow to explore income and spending" /></a>&nbsp;
-  <a href="https://laluarifta.github.io/interactive-SaaS-Workspace-Notes-Dashboard-web/"><img src="./img/portfolio/noteflow.webp" width="48%" alt="Open NoteFlow, a workspace for team notes and tasks" /></a>
+  <a href="https://laluarifta.github.io/dashboard-vitalix-health-record/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/vitalix.webp">
+    <img src="./img/portfolio/vitalix-demo.webp" width="48%" alt="Open Vitalix, a health records dashboard" />
+  </picture></a>
+  <a href="https://laluarifta.github.io/goodle_drive_cloud_storage_ui/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/goodle-drive.webp">
+    <img src="./img/portfolio/goodle-drive-demo.webp" width="48%" alt="Open Goodle Drive, a cloud file manager" />
+  </picture></a><br>
+  <a href="https://laluarifta.github.io/heroes_financial_analytics_money_flow_dashboard/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/money-flow.webp">
+    <img src="./img/portfolio/money-flow-demo.webp" width="48%" alt="Open Money Flow to explore income and spending" />
+  </picture></a>
+  <a href="https://laluarifta.github.io/interactive-SaaS-Workspace-Notes-Dashboard-web/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/noteflow.webp">
+    <img src="./img/portfolio/noteflow-demo.webp" width="48%" alt="Open NoteFlow, a workspace for team notes and tasks" />
+  </picture></a>
 </p>
 
 ## Learning projects
 
 <p align="center">
-  <a href="https://laluarifta.github.io/java-materi/"><img src="./img/portfolio/java-materi-gradient.webp" width="32%" alt="Open KelasJava" /></a>&nbsp;
-  <a href="https://laluarifta.github.io/Materi-Dart/"><img src="./img/portfolio/materi-dart-gradient.webp" width="32%" alt="Open DartLab" /></a>&nbsp;
-  <a href="https://laluarifta.github.io/Materi-Sort/"><img src="./img/portfolio/materi-sort-gradient.webp" width="32%" alt="Open SortLab" /></a>
+  <a href="https://laluarifta.github.io/java-materi/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/java-materi-gradient.webp">
+    <img src="./img/portfolio/kelasjava-demo.webp" width="32%" alt="Open KelasJava" />
+  </picture></a>
+  <a href="https://laluarifta.github.io/Materi-Dart/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/materi-dart-gradient.webp">
+    <img src="./img/portfolio/dartlab-demo.webp" width="32%" alt="Open DartLab" />
+  </picture></a>
+  <a href="https://laluarifta.github.io/Materi-Sort/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./img/portfolio/materi-sort-gradient.webp">
+    <img src="./img/portfolio/sortlab-demo.webp" width="32%" alt="Open SortLab" />
+  </picture></a>
 </p>
 
 ## Experience
