@@ -28,9 +28,9 @@
 ## Learning projects
 
 <p align="center">
-  <a href="https://laluarifta.github.io/java-materi/"><img src="./img/portfolio/java-materi.webp" width="32%" alt="Open KelasJava" /></a>&nbsp;
-  <a href="https://laluarifta.github.io/Materi-Dart/"><img src="./img/portfolio/materi-dart.webp" width="32%" alt="Open DartLab" /></a>&nbsp;
-  <a href="https://laluarifta.github.io/Materi-Sort/"><img src="./img/portfolio/materi-sort.webp" width="32%" alt="Open SortLab" /></a>
+  <a href="https://laluarifta.github.io/java-materi/"><img src="./img/portfolio/java-materi-gradient.webp" width="32%" alt="Open KelasJava" /></a>&nbsp;
+  <a href="https://laluarifta.github.io/Materi-Dart/"><img src="./img/portfolio/materi-dart-gradient.webp" width="32%" alt="Open DartLab" /></a>&nbsp;
+  <a href="https://laluarifta.github.io/Materi-Sort/"><img src="./img/portfolio/materi-sort-gradient.webp" width="32%" alt="Open SortLab" /></a>
 </p>
 
 ## Experience
