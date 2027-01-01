@@ -5,7 +5,8 @@
 
 <p align="center">
   <strong>Hi, I’m Ayek.</strong> I work in IT operations at <strong>BPR NTB</strong> in Lombok, Indonesia.<br>
-  I manage networks and use Ansible to automate Linux server configuration.
+  I build websites, design user interfaces and user experiences, and create animations.<br>
+  I also maintain laptops, desktops, and smartphones, and configure MikroTik routers.
 </p>
 
 <p align="center">
