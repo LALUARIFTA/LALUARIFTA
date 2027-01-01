@@ -27,13 +27,11 @@
 
 ## Learning projects
 
-<table width="100%">
-  <tr>
-    <td align="center" width="33%"><a href="https://github.com/LALUARIFTA/java-materi"><img src="./img/portfolio/java-materi.webp" width="100%" alt="KelasJava lesson and code editor" /><br><strong>Java</strong></a></td>
-    <td align="center" width="34%"><a href="https://github.com/LALUARIFTA/Materi-Dart"><img src="./img/portfolio/materi-dart.webp" width="100%" alt="DartLab lesson on variables and data types" /><br><strong>Dart</strong></a></td>
-    <td align="center" width="33%"><a href="https://github.com/LALUARIFTA/Materi-Sort"><img src="./img/portfolio/materi-sort.webp" width="100%" alt="SortLab bubble sort visualization" /><br><strong>Sorting</strong></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://laluarifta.github.io/java-materi/"><img src="./img/portfolio/java-materi.webp" width="32%" alt="Open KelasJava" /></a>&nbsp;
+  <a href="https://laluarifta.github.io/Materi-Dart/"><img src="./img/portfolio/materi-dart.webp" width="32%" alt="Open DartLab" /></a>&nbsp;
+  <a href="https://laluarifta.github.io/Materi-Sort/"><img src="./img/portfolio/materi-sort.webp" width="32%" alt="Open SortLab" /></a>
+</p>
 
 ## Experience
 
