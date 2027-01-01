@@ -10,10 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://porto.laluarif.site/"><strong>Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/lalu-arif/">LinkedIn</a> ·
-  <a href="mailto:gawahkocak@gmail.com">Email</a> ·
-  <a href="https://www.dicoding.com/users/laluarifta/academies">Dicoding</a><br>
+  <a href="https://porto.laluarif.site/"><img src="./img/portfolio/portfolio.png" width="32" height="32" alt="Portfolio" title="Portfolio" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/lalu-arif/"><img src="./img/portfolio/linkedin.png" width="32" height="32" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:gawahkocak@gmail.com"><img src="./img/portfolio/gmail.png" width="32" height="32" alt="Email" title="Email" /></a>&nbsp;&nbsp;
+  <a href="https://www.dicoding.com/users/laluarifta/academies"><img src="./img/portfolio/dicoding.png" width="32" height="32" alt="Dicoding" title="Dicoding" /></a>
+</p>
+
+<p align="center">
   I share new dashboard templates and updates with the community on <a href="https://www.threads.com/@ll.ayk">Threads</a>.
 </p>
 
